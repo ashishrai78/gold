@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "43542082483",
+    "firebase_url": "https://oram-7e036-default-rtdb.firebaseio.com",
+    "project_id": "oram-7e036",
+    "storage_bucket": "oram-7e036.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43542082483:android:4b143cdd3c6a3a06d251c6",
+        "android_client_info": {
+          "package_name": "com.example.gold"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2frj2hYaFdEiSj6NBUIigf6m28ywHcj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
